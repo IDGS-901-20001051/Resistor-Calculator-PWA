@@ -1,0 +1,115 @@
+/* index.css */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700&family=Playfair+Display:wght@400;700&display=swap');
+
+:root {
+  /* Paleta de colores */
+  --color-dark-bg: #1a1a2e; /* Fondo oscuro principal */
+  --color-dark-card: #2c2c44; /* Fondo para tarjetas/secciones */
+  --color-text-light: #e0e0e0; /* Color de texto claro */
+  --color-text-accent: #8aa4ff; /* Color de acento para enlaces/botones */
+  --color-button-hover: #6a7eff; /* Color de hover para botones */
+  --color-border-dark: #4a4e69; /* Borde sutil oscuro */
+  --color-input-bg: #3b3b5c; /* Fondo de inputs */
+
+  /* Fuentes */
+  font-family: 'Montserrat', sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: dark; /* Preferencia de esquema de color */
+  color: var(--color-text-light);
+  background-color: var(--color-dark-bg);
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  margin: 0;
+  display: flex;
+  justify-content: center; /* Centra el contenido horizontalmente */
+  align-items: center; /* Centra el contenido verticalmente */
+  min-width: 320px;
+  min-height: 100vh;
+  background-color: var(--color-dark-bg);
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Playfair Display', serif; /* Una fuente más elegante para títulos */
+  color: var(--color-text-light);
+  margin-bottom: 0.5em;
+}
+
+a {
+  font-weight: 500;
+  color: var(--color-text-accent);
+  text-decoration: none;
+}
+a:hover {
+  color: var(--color-button-hover);
+}
+
+button {
+  border-radius: 10px;
+  border: none; /* Quitamos el borde por defecto */
+  padding: 0.8em 1.5em;
+  font-size: 1.1em;
+  font-weight: 600;
+  font-family: 'Montserrat', sans-serif;
+  background-color: var(--color-text-accent); /* Color de acento para el botón */
+  color: white;
+  cursor: pointer;
+  transition: background-color 0.25s ease-in-out, transform 0.25s ease-in-out;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+}
+button:hover {
+  background-color: var(--color-button-hover);
+  transform: translateY(-2px);
+}
+button:focus,
+button:focus-visible {
+  outline: 4px auto var(--color-button-hover);
+  outline-offset: 2px;
+}
+
+input[type="text"],
+input[type="date"] {
+  width: calc(100% - 20px); /* Ajusta el ancho para el padding */
+  padding: 12px 10px;
+  margin-bottom: 15px;
+  border-radius: 8px;
+  border: 1px solid var(--color-border-dark);
+  background-color: var(--color-input-bg);
+  color: var(--color-text-light);
+  font-family: 'Montserrat', sans-serif;
+  font-size: 1em;
+  transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+input[type="text"]:focus,
+input[type="date"]:focus {
+  border-color: var(--color-text-accent);
+  box-shadow: 0 0 0 3px rgba(138, 164, 255, 0.3); /* Un brillo al enfocar */
+  outline: none;
+}
+
+/* Estilos para el placeholder */
+input::placeholder {
+  color: #a0a0b0;
+  opacity: 0.7;
+}
+
+/* Para navegadores con esquemas de color preferidos */
+@media (prefers-color-scheme: light) {
+  :root {
+    --color-dark-bg: #f0f2f5;
+    --color-dark-card: #ffffff;
+    --color-text-light: #333333;
+    --color-text-accent: #6a7eff;
+    --color-button-hover: #5465d8;
+    --color-border-dark: #cccccc;
+    --color-input-bg: #fdfdff;
+  }
+}
