@@ -32,14 +32,17 @@ body {
   justify-content: center; /* Centra el contenido horizontalmente */
   align-items: center; /* Centra el contenido verticalmente */
   min-width: 320px;
-  min-height: 100vh;
+  min-height: 100vh; /* Asegura que el body ocupe al menos todo el alto de la ventana */
   background-color: var(--color-dark-bg);
+  box-sizing: border-box; /* Importante para el padding y ancho */
+  padding: 1rem; /* Añadir un poco de padding general en el body */
 }
 
 h1, h2, h3, h4, h5, h6 {
   font-family: 'Playfair Display', serif; /* Una fuente más elegante para títulos */
   color: var(--color-text-light);
   margin-bottom: 0.5em;
+  line-height: 1.2; /* Ajustar line-height para títulos */
 }
 
 a {
@@ -63,6 +66,9 @@ button {
   cursor: pointer;
   transition: background-color 0.25s ease-in-out, transform 0.25s ease-in-out;
   box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Sombra para darle profundidad */
+  width: 100%; /* El botón ocupa todo el ancho disponible */
+  max-width: 300px; /* Limita el ancho del botón en pantallas grandes */
+  margin-top: 1.5rem; /* Espacio superior para el botón */
 }
 button:hover {
   background-color: var(--color-button-hover);
@@ -86,6 +92,7 @@ input[type="date"] {
   font-family: 'Montserrat', sans-serif;
   font-size: 1em;
   transition: border-color 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+  box-sizing: border-box; /* Asegura que el padding no aumente el ancho */
 }
 
 input[type="text"]:focus,
